@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1b3c96" />
+    <meta
+      name="description"
+      content="مركز زاد المعرفة لخدمات رياض الأطفال — خبرة 20 عاماً. تأسيس وتجهيز الروضات، الوسائل التعليمية، المطبوعات، تجهيز حصص المعاينة والورش. أرسل طلبك في دقيقة."
+    />
+
+    <!-- ========= معاينة الرابط عند المشاركة =========
+         ⚠️ غيّر العنوان أدناه إلى رابط الموقع الفعلي بعد رفعه
+         (og:url و og:image و twitter:image) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:site_name" content="مركز زاد المعرفة" />
+    <meta
+      property="og:title"
+      content="مركز زاد المعرفة — لخدمات رياض الأطفال"
+    />
+    <meta
+      property="og:description"
+      content="خبرة 20 عاماً • تأسيس وتجهيز الروضات • الوسائل التعليمية • المطبوعات • حصص المعاينة والورش. أرسل طلبك في دقيقة."
+    />
+    <meta
+      property="og:url"
+      content="https://mohamedshasha.github.io/zad-almarefa/"
+    />
+    <meta
+      property="og:image"
+      content="https://mohamedshasha.github.io/zad-almarefa/preview.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="مركز زاد المعرفة — لخدمات رياض الأطفال"
+    />
+    <meta
+      name="twitter:description"
+      content="خبرة 20 عاماً في مجال رياض الأطفال. جودة في العمل • دقة في المواعيد • أسعار لا تنافس."
+    />
+    <meta
+      name="twitter:image"
+      content="https://mohamedshasha.github.io/zad-almarefa/preview.jpg"
+    />
+
+    <link rel="icon" href="favicon.png" type="image/png" />
+
+    <!-- ========= تثبيت التطبيق على شاشة الهاتف ========= -->
+    <link rel="manifest" href="manifest.json" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="زاد المعرفة" />
+    <meta name="application-name" content="زاد المعرفة" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Tajawal:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title data-i18n="doc.title">طلب خدمة - مركز زاد المعرفة</title>
+  </head>
+  <body>
+    <div class="container">
+      <button
+        type="button"
+        id="langToggle"
+        class="lang-toggle"
+        aria-label="Switch language"
+      >
+        EN
+      </button>
+
+      <img src="logo.png" alt="مركز زاد المعرفة" class="logo" />
+
+      <p class="moving-text" data-i18n="brand">مركز زاد المعرفة</p>
+      <p class="sub-brand" data-i18n="subBrand">لخدمات رياض الأطفال</p>
+
+      <h2 class="pulse" data-i18n-html="tagline">
+        خبرة <strong>20</strong> عاماً في مجال رياض الأطفال
+      </h2>
+
+      <div class="badges">
+        <span class="b1" data-i18n="badge.quality">جودة في العمل</span>
+        <span class="b2" data-i18n="badge.time">دقة في المواعيد</span>
+        <span class="b3" data-i18n="badge.price">أسعار لا تنافس</span>
+      </div>
+
+      <p class="trust-line" data-i18n-html="trust">
+        مواصلة في خدمة رياض الأطفال وتأسيسها وتوفير كافة الوسائل التعليمية —
+        و<strong>يوجد متخصص تربوي</strong> لمتابعة العمل معك
+      </p>
+      <div class="chips">
+        <span data-i18n="chip.1">رياض أطفال</span>
+        <span data-i18n="chip.2">أساس</span>
+        <span data-i18n="chip.3">ثانوي</span>
+      </div>
+
+      <label for="service" data-i18n="label.service">الخدمة المطلوبة:</label>
+      <select id="service" onchange="updateService()">
+        <optgroup data-i18n-label="grp.setup" label="تأسيس وتجهيز الروضات">
+          <option value="setup" data-i18n="s.setup">تأسيس روضة كاملة</option>
+          <option value="aids" data-i18n="s.aids">الوسائل التعليمية</option>
+          <option value="yard" data-i18n="s.yard">
+            ألعاب الساحة (محلي - مستورد)
+          </option>
+          <option value="corners" data-i18n="s.corners">أركان تعليمية</option>
+          <option value="puppet" data-i18n="s.puppet">مسرح عرائس كامل</option>
+          <option value="seating" data-i18n="s.seating">
+            إجلاس بمقاسات مختلفة
+          </option>
+        </optgroup>
+        <optgroup data-i18n-label="grp.print" label="كل أنواع المطبوعات">
+          <option value="ads" data-i18n="s.ads">إعلانات</option>
+          <option value="receipts" data-i18n="s.receipts">إيصالات مالية</option>
+          <option value="followup" data-i18n="s.followup">دفاتر متابعة</option>
+          <option value="coloring" data-i18n="s.coloring">
+            دفاتر رسم وتلوين
+          </option>
+          <option value="invites" data-i18n="s.invites">كروت دعوة</option>
+          <option value="bcards" data-i18n="s.bcards">كروت شخصية</option>
+          <option value="stamps" data-i18n="s.stamps">أختام</option>
+          <option value="sashes" data-i18n="s.sashes">وشاحات</option>
+        </optgroup>
+        <optgroup data-i18n-label="grp.lesson" label="تجهيز لحصص المعاينة">
+          <option value="prep" data-i18n="s.prep">
+            طباعة التحضير (ملون - أبيض وأسود) مع صور مصاحبة
+          </option>
+          <option value="copies" data-i18n="s.copies">تصوير أوراق</option>
+          <option value="lessonAids" data-i18n="s.lessonAids">
+            وسائل مصاحبة للحصة
+          </option>
+          <option value="songs" data-i18n="s.songs">
+            أغاني وأناشيد مصاحبة
+          </option>
+          <option value="certs" data-i18n="s.certs">
+            شهادات وهدايا تقديرية
+          </option>
+          <option value="cornerNames" data-i18n="s.cornerNames">
+            مسميات الأركان
+          </option>
+          <option value="nutrition" data-i18n="s.nutrition">التغذية</option>
+          <option value="rewards" data-i18n="s.rewards">
+            كروت تحفيزية للأطفال
+          </option>
+          <option value="lessonFull" data-i18n="s.lessonFull">
+            تجهيز حصة معاينة كاملة
+          </option>
+        </optgroup>
+        <optgroup data-i18n-label="grp.workshop" label="الورش">
+          <option value="backdrops" data-i18n="s.backdrops">
+            خلفيات (ورقية - فليكس - بنر)
+          </option>
+          <option value="leaflets" data-i18n="s.leaflets">
+            طباعة وتصوير نشرات تربوية مصاحبة
+          </option>
+          <option value="wsCerts" data-i18n="s.wsCerts">
+            شهادات وهدايا تقديرية للورشة
+          </option>
+          <option value="wsInvites" data-i18n="s.wsInvites">
+            طباعة كروت وخطابات دعوة لحضور الورشة
+          </option>
+          <option value="wsPhotos" data-i18n="s.wsPhotos">
+            صور مصاحبة لمسمى الورشة
+          </option>
+          <option value="wsApplied" data-i18n="s.wsApplied">
+            عمل مطبقات مصاحبة
+          </option>
+          <option value="wsFull" data-i18n="s.wsFull">تجهيز ورشة كاملة</option>
+        </optgroup>
+        <option value="consult" data-i18n="s.consult">
+          استشارة مع المتخصص التربوي
+        </option>
+        <option value="other" data-i18n="s.other">طلب آخر (أكتب طلبك)</option>
+      </select>
+
+      <!-- حقل لكتابة خدمة غير موجودة في القائمة -->
+      <input
+        type="text"
+        id="customService"
+        data-i18n-ph="ph.customService"
+        placeholder="اكتب ما تحتاجه"
+        style="display: none"
+      />
+
+      <label for="kind" data-i18n="label.kind">الجهة الطالبة:</label>
+      <select id="kind" onchange="updateKind()">
+        <option value="kg" data-i18n="k.kg">روضة أطفال</option>
+        <option value="newKg" data-i18n="k.newKg">روضة جديدة (تحت التأسيس)</option>
+        <option value="basic" data-i18n="k.basic">مدرسة أساس</option>
+        <option value="secondary" data-i18n="k.secondary">مدرسة ثانوي</option>
+        <option value="teacher" data-i18n="k.teacher">معلمة / معلم</option>
+        <option value="trainee" data-i18n="k.trainee">
+          متدربة (حصة معاينة)
+        </option>
+        <option value="center" data-i18n="k.center">مركز تدريب</option>
+        <option value="ngo" data-i18n="k.ngo">منظمة / جمعية</option>
+        <option value="parent" data-i18n="k.parent">ولي أمر</option>
+        <option value="other" data-i18n="k.other">جهة أخرى</option>
+      </select>
+
+      <!-- حقل لكتابة جهة غير موجودة في القائمة -->
+      <input
+        type="text"
+        id="customKind"
+        data-i18n-ph="ph.customKind"
+        placeholder="اكتب الجهة"
+        style="display: none"
+      />
+
+      <label for="package" data-i18n="label.package">الميزانية المناسبة:</label>
+      <select id="package">
+        <option value="eco" data-i18n="p.eco">اقتصادية</option>
+        <option value="mid" data-i18n="p.mid">متوسطة</option>
+        <option value="full" data-i18n="p.full">متكاملة</option>
+        <option value="advice" data-i18n="p.advice">أريد اقتراحكم</option>
+      </select>
+
+      <label for="deliveryTime" data-i18n="label.delivery">
+        موعد الاستلام:
+      </label>
+      <select id="deliveryTime">
+        <option value="today" data-i18n="d.today">اليوم نفسه</option>
+        <option value="24h" data-i18n="d.24h">خلال 24 ساعة</option>
+        <option value="48h" data-i18n="d.48h">خلال 48 ساعة</option>
+        <option value="3d" data-i18n="d.3d">3 أيام</option>
+        <option value="1w" data-i18n="d.1w">أسبوع</option>
+        <option value="2w" data-i18n="d.2w">أسبوعين</option>
+        <option value="1m" data-i18n="d.1m">شهر</option>
+        <option value="agree" data-i18n="d.agree">حسب الاتفاق</option>
+      </select>
+
+      <label for="eventDate" class="date-label" data-i18n="label.date">
+        تاريخ الحصة / الورشة / الافتتاح (اختياري):
+      </label>
+      <input type="date" id="eventDate" class="date-input" />
+
+      <div class="input-container">
+        <input type="text" id="name" placeholder=" " />
+        <label for="name" class="placeholder" data-i18n="ph.name">
+          الاسم / اسم الروضة أو المدرسة
+        </label>
+      </div>
+
+      <div class="input-container">
+        <input type="text" id="location" placeholder=" " />
+        <label for="location" class="placeholder" data-i18n="ph.location">
+          المدينة والحي
+        </label>
+      </div>
+
+      <div class="input-container">
+        <input type="tel" id="phone" placeholder=" " />
+        <label for="phone" class="placeholder" data-i18n="ph.phone">
+          رقم الهاتف / واتساب
+        </label>
+      </div>
+
+      <div class="input-container">
+        <input type="text" id="notes" placeholder=" " />
+        <label for="notes" class="placeholder" data-i18n="ph.notes">
+          الكمية والتفاصيل (اختياري)
+        </label>
+      </div>
+
+      <button class="btn-check" onclick="submitOrder()" data-i18n="btn.check">
+        التأكد من البيانات
+      </button>
+
+      <div id="orderConfirmation" style="display: none">
+        <p>
+          <span data-i18n="conf.saved">تم تسجيل طلبك ✓</span>
+          <span class="ref-label" data-i18n="conf.ref">الرقم المرجعي:</span>
+          <span id="orderNumber"></span>
+        </p>
+      </div>
+
+      <button class="btn-send" id="orderButton" data-i18n="btn.send">
+        أرسل الطلب الآن
+      </button>
+
+      <!-- يظهر فقط إذا منع المتصفح فتح واتساب -->
+      <div id="fallbackBox" style="display: none">
+        <p class="fallback-title" data-i18n="fb.title">
+          لم يفتح واتساب؟ انسخ طلبك وأرسله لنا:
+        </p>
+        <textarea id="fallbackText" readonly rows="8"></textarea>
+        <button class="btn-copy" id="copyBtn" data-i18n="btn.copy">
+          انسخ نص الطلب
+        </button>
+        <a id="waLink" class="wa-link" href="#" target="_blank" rel="noopener"
+          ><span data-i18n="fb.link">فتح واتساب يدوياً</span></a
+        >
+      </div>
+
+      <p class="teaser" id="teaser"></p>
+
+      <!-- بيانات التواصل -->
+      <div class="contact">
+        <p class="contact-addr">
+          <span aria-hidden="true">📍</span>
+          <span data-i18n="addr">أمدرمان البوستة - غرب بنك أمدرمان الوطني</span>
+        </p>
+        <p class="contact-phones">
+          <span aria-hidden="true">☎️</span>
+          <a href="tel:+249918269611" dir="ltr">0918269611</a>
+          <span class="sep">-</span>
+          <a href="tel:+249912377988" dir="ltr">0912377988</a>
+        </p>
+        <p class="slogan" data-i18n="slogan">وبكم دوماً نرتقي</p>
+      </div>
+
+      <!-- زر تثبيت التطبيق — يظهر فقط إذا كان الجهاز يدعم التثبيت -->
+      <button
+        type="button"
+        id="installBtn"
+        class="btn-install"
+        style="display: none"
+        data-i18n="btn.install"
+      >
+        ثبّت التطبيق على هاتفك
+      </button>
+
+      <!-- إرشادات آيفون — تظهر فقط على أجهزة أبل -->
+      <p class="ios-hint" id="iosHint" style="display: none">
+        <span data-i18n="ios.hint">
+          لتثبيت التطبيق على آيفون: اضغط زر المشاركة ⬆️ ثم "إضافة إلى الشاشة
+          الرئيسية"
+        </span>
+      </p>
+
+      <script src="script.js"></script>
+    </div>
+
+    <!-- ========= زر واتساب العائم ========= -->
+    <a
+      id="waFloat"
+      class="wa-float"
+      href="#"
+      target="_blank"
+      rel="noopener"
+      aria-label="تواصل معنا على واتساب"
+    >
+      <span class="wa-float__label" data-i18n="wa.label">تواصل معنا</span>
+      <span class="wa-float__btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            d="M12 3C6.9 3 2.8 6.6 2.8 11c0 2.3 1.1 4.4 3 5.9l-.8 3.5 3.7-1.8c1.1.3 2.2.5 3.3.5 5.1 0 9.2-3.6 9.2-8.1S17.1 3 12 3z"
+          />
+          <circle class="wa-dot" cx="8.4" cy="11" r="1.15" />
+          <circle class="wa-dot" cx="12" cy="11" r="1.15" />
+          <circle class="wa-dot" cx="15.6" cy="11" r="1.15" />
+        </svg>
+      </span>
+      <span class="wa-float__ring" aria-hidden="true"></span>
+    </a>
+  </body>
+</html>
